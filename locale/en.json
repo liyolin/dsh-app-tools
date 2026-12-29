@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Command line, private files and ADB access",
+    "description": "Adds Command line, Private files and ADB access to the left sidebar below Linux environment. Command line runs shell commands as this app (no root), tracks the working directory, has no TTY so interactive programs do not work, and stops a command after 120 seconds. Private files browses, previews, renames, deletes, creates folders in, and exports files from this app’s private data directory (/data/data/com.dsharnessmobile.shell); it cannot reach other apps’ data. ADB access shows a generated token and curl commands so adb shell (or adb forward from a computer) can list, download, upload, rename, delete and create folders through the same file routes; the token is sent in the x-dsh-app-tools-token header and can be regenerated; it opens the whole app-private directory (including app configuration and credentials), so keep it private. Export copies files to /sdcard/Download/dsh-out in shared storage after a confirmation."
+  }
+}

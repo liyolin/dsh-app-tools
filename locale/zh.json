@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "命令行、私有文件与 ADB 接入",
+    "description": "在左侧栏“Linux 环境”下方新增三个入口。“命令行工具”以本应用的身份执行 shell 命令（无需 root），跟踪当前目录；没有 TTY，交互式程序不可用，命令 120 秒后终止。“私有文件”可浏览、预览、重命名、删除、新建文件夹，并导出本应用私有数据目录（/data/data/com.dsharnessmobile.shell）里的文件；无法读取其他应用的数据。“ADB 接入”显示生成的访问令牌和 curl 命令，让 adb shell（或电脑上 adb forward 后）通过同一组文件接口列出、下载、上传、重命名、删除和新建文件夹；令牌放在 x-dsh-app-tools-token 请求头里，可随时重新生成；它能访问整个应用私有目录（包括应用配置和凭据），请妥善保管。导出会在确认后把文件复制到共享存储的 /sdcard/Download/dsh-out。"
+  }
+}

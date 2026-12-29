@@ -1,0 +1,5 @@
+# App tools bundle: Host routes (/api/app-tools/...) plus the Client sidebar
+# entries "Command line", "Private files" and "ADB access".
+- insert:
+    - id: app-tools
+      name: '@local/dsh-app-tools'
